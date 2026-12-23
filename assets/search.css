@@ -1,0 +1,93 @@
+.osoitehaku {
+	position: relative;
+	max-width: 32rem;
+}
+
+.osoitehaku label {
+	display: block;
+	margin-bottom: 0.3rem;
+}
+
+.osoitehaku input {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0.6rem 0.7rem;
+	border: 1px solid #767676;
+	border-radius: 3px;
+	background: #fff;
+	color: #1a1a1a;
+	font: inherit;
+	font-size: max(1em, 16px); /* Smaller text makes iPhones zoom in. */
+}
+
+.osoitehaku ul {
+	position: absolute;
+	z-index: 100;
+	left: 0;
+	right: 0;
+	max-height: 20rem;
+	margin: 2px 0 0;
+	padding: 0;
+	overflow-y: auto;
+	border: 1px solid #767676;
+	border-radius: 3px;
+	background: #fff;
+	color: #1a1a1a;
+	list-style: none;
+}
+
+.osoitehaku ul[hidden] {
+	display: none;
+}
+
+.osoitehaku li {
+	margin: 0;
+	padding: 0.6rem 0.7rem;
+	cursor: pointer;
+}
+
+.osoitehaku li + li {
+	border-top: 1px solid #e4e4e4;
+}
+
+.osoitehaku li:hover,
+.osoitehaku li[aria-selected="true"] {
+	background: #ececec;
+}
+
+.osoitehaku-status {
+	margin: 0.4rem 0 0;
+}
+
+.osoitehaku-status:empty {
+	margin: 0;
+}
+
+.osoitehaku dialog {
+	box-sizing: border-box;
+	width: min(28rem, calc(100vw - 2rem));
+	margin: auto;
+	padding: 1.5rem;
+	border: 0;
+	border-radius: 4px;
+	background: #fff;
+	color: #1a1a1a;
+}
+
+.osoitehaku dialog::backdrop {
+	background: rgb(0 0 0 / 50%);
+}
+
+.osoitehaku dialog p {
+	margin: 0 0 1.25rem;
+}
+
+.osoitehaku dialog button {
+	padding: 0.5rem 1rem;
+	border: 1px solid #767676;
+	border-radius: 3px;
+	background: #fff;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<ruleset name="Osoitehaku">
+	<file>.</file>
+	<arg name="extensions" value="php"/>
+	<rule ref="WordPress">
+		<!-- The plugin has a table of its own, so it has to query it directly. -->
+		<exclude name="WordPress.DB.DirectDatabaseQuery"/>
+	</rule>
+</ruleset>
